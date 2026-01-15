@@ -1,0 +1,56 @@
+/* Se quiser esconder a barra de scroll horizontal se os nomes forem longos */
+.tree-container {
+  overflow-x: hidden !important;
+}
+
+/* Customizando a barra de scroll (opcional) */
+.tree-container::-webkit-scrollbar {
+  width: 8px;
+}
+.tree-container::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+.node-container .content-item {
+    break-inside: avoid;          /* Modern browsers */
+    page-break-inside: avoid;     /* For print / older browsers */
+    -webkit-column-break-inside: avoid; /* Safari/Chrome column layouts */
+    -moz-column-break-inside: avoid;    /* Firefox column layouts */
+    display: inline-block; /* Keeps the whole block together */
+}
+
+.node-button-svgcaret {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.node-button {
+  width: 1em;
+  /* height: 1em; */
+}
+
+.node-container-default {
+  background-color: transparent;
+  color: #cccccc;  
+}
+
+.node-container-default:hover {  
+    background-color: #7379f533;    
+}
+
+.node-container-selected {
+  background-color: #646cff;
+  color: #ffffff;  
+}
+
+.node-container-focused {
+  background-color: #646cff1a;
+  color: #ffffff;
+}
+
+.node-container-outlined {
+  outline: 2px solid #646cffaa;
+  outline-offset: 2px;
+}
